@@ -31,4 +31,9 @@ public class Storage(string storagePath)
     {
         return _posts.Contains(post);
     }
+
+    public bool HasPost(Func<Post, bool> predicate)
+    {
+        return _posts.Any(predicate);
+    }
 }
